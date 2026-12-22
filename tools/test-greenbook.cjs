@@ -1,0 +1,11 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const file=p=>fs.readFileSync(p,'utf8');
+const dom={};const get=id=>dom[id]||(dom[id]={innerHTML:'',textContent:'',value:'',addEventListener(t,f){this[t]=f},scrollIntoView(){}});
+const layer=()=>({addTo(){return this},bindPopup(){return this},setView(){return this},clearLayers(){return this}});
+const c={window:{addEventListener(){}},document:{getElementById:get},location:{hash:''},L:{map:layer,tileLayer:layer,circleMarker:layer,layerGroup:layer}};vm.createContext(c);
+vm.runInContext(file('data/greenbook.js'),c);vm.runInContext(file('greenbook.js'),c);
+const G=c.window.BF_GREENBOOK;assert.equal(G.rows.length,47);assert.equal(G.groups.length,20);assert.equal(G.groups.filter(g=>g.point).length,16);assert(G.rows.every(r=>G.groups.some(g=>g.id===r.group)));assert.equal(G.rows.filter(r=>r.edition==='1946').length,13);
+assert(dom.gbCards.innerHTML.includes('Bedford Inn'));assert(dom.gbCards.innerHTML.includes('1956'));assert(dom.gbCards.innerHTML.includes('Conflicting address'));
+dom.gbYear.value='1963-64';dom.gbYear.change();assert(dom.gbCards.innerHTML.includes('King Cole Motel'));assert(!dom.gbCards.innerHTML.includes('id="bedford"'));assert(dom.gbCount.textContent.includes('5 edition rows'));
+dom.gbReset.onclick();dom.gbSearch.value='McNeill';dom.gbSearch.input();assert(dom.gbCards.innerHTML.includes('Restful Inn'));assert(!dom.gbCards.innerHTML.includes('King Cole Motel'));assert(file('index.html').includes('greenbook.html'));assert(file('data/greenbook-listings.csv').split(/\r?\n/).filter(Boolean).length===48);
+console.log('PASS: 47 records, 20 place groups, 13 original-page transcriptions, map eligibility, filter/search, homepage link and CSV.');

@@ -1,0 +1,1482 @@
+{
+  "groups": [
+    {
+      "id": "bedford",
+      "title": "Bedford Inn",
+      "category": "Lodging & nightlife",
+      "address": "203–209 Moore Street",
+      "summary": "The 1937 directory identifies John T. Smith as manager at 203 Moore. In 1939 Ocia M. Smith is named, with furnished rooms at 209 Moore and an annex at 203; by 1943 William L. Dixon appears at 203. The Green Book listed the inn both as a hotel and a tavern. The double listing shows the inn’s multiple services, not two separate properties.",
+      "evidence": [
+        {
+          "year": "1937",
+          "page": 34,
+          "url": "https://archive.org/details/hillsfayettevill1937unse/page/n33/mode/1up"
+        },
+        {
+          "year": "1939",
+          "page": 38,
+          "url": "https://archive.org/details/hillsfayettevill1939unse/page/n37/mode/1up"
+        },
+        {
+          "year": "1939",
+          "page": 376,
+          "url": "https://archive.org/details/hillsfayettevill1939unse/page/n375/mode/1up"
+        },
+        {
+          "year": "1943",
+          "page": 47,
+          "url": "https://archive.org/details/hillsfayettevill00hill/page/n46/mode/1up"
+        }
+      ],
+      "present": "Moore Street near Ramsey Street; building survival unverified.",
+      "point": [
+        35.06000682,
+        -78.87835866
+      ],
+      "inst": ""
+    },
+    {
+      "id": "restful",
+      "title": "Restful Inn / Lizzie McNeill’s tourist home",
+      "category": "Lodging & nightlife",
+      "address": "418 Gillespie Street",
+      "summary": "In 1924 Thomas H. McNeill, a funeral director, lived at this address. In 1937 and 1939 Lizzie C. McNeill is recorded as a dressmaker there; the 1946 directory lists her as the proprietor of the Restful Inn, and in 1951 identifies the Restful Inn Tourist Home. The Green Book’s hotel and tourist-home entries share 418 Gillespie in 1946–47. The 1956 sheet has a conflicting hotel address, so no move is inferred.",
+      "evidence": [
+        {
+          "year": "1924",
+          "page": 224,
+          "url": "https://archive.org/details/hilldirectorycos05hill/page/n223/mode/1up"
+        },
+        {
+          "year": "1937",
+          "page": 186,
+          "url": "https://archive.org/details/hillsfayettevill1937unse/page/n185/mode/1up"
+        },
+        {
+          "year": "1939",
+          "page": 185,
+          "url": "https://archive.org/details/hillsfayettevill1939unse/page/n184/mode/1up"
+        },
+        {
+          "year": "1946",
+          "page": 365,
+          "url": "https://archive.org/details/hillsfayettevill46hill/page/n364/mode/1up"
+        },
+        {
+          "year": "1951",
+          "page": 399,
+          "url": "https://archive.org/details/hillsfayettevill1951hill/page/n398/mode/1up"
+        },
+        {
+          "year": "1953",
+          "page": 412,
+          "url": "https://archive.org/details/hillsfayettevill1953hill/page/n411/mode/1up"
+        }
+      ],
+      "present": "Gillespie Street today; historical parcel and building survival not verified.",
+      "point": [
+        35.04554201,
+        -78.88076988
+      ],
+      "inst": ""
+    },
+    {
+      "id": "deluxe",
+      "title": "DeLuxe Barber Shop",
+      "category": "Personal care",
+      "address": "133 Person Street",
+      "summary": "The 1937 directory identifies Henry H. Covington and James H. Smith with the shop; in 1939 and 1943 Henry Covington is named at 133 Person. The 1946 book’s misprint “DeLuxr—Pesno St.” is reconciled by these directory records and the 1947 sheet’s editorial correction. The shop provided a familiar service for travelers and local residents.",
+      "evidence": [
+        {
+          "year": "1937",
+          "page": 83,
+          "url": "https://archive.org/details/hillsfayettevill1937unse/page/n82/mode/1up"
+        },
+        {
+          "year": "1939",
+          "page": 86,
+          "url": "https://archive.org/details/hillsfayettevill1939unse/page/n85/mode/1up"
+        },
+        {
+          "year": "1943",
+          "page": 135,
+          "url": "https://archive.org/details/hillsfayettevill00hill/page/n134/mode/1up"
+        },
+        {
+          "year": "1953",
+          "page": 144,
+          "url": "https://archive.org/details/hillsfayettevill1953hill/page/n143/mode/1up"
+        }
+      ],
+      "present": "Person Street corridor; exact present parcel not verified.",
+      "point": [
+        35.04878456,
+        -78.86719031
+      ],
+      "inst": "deluxe"
+    },
+    {
+      "id": "brown",
+      "title": "Mrs. Brown / Brown’s Beauty Shop",
+      "category": "Personal care",
+      "address": "133 Person Street (directory candidate)",
+      "summary": "The 1937 and 1939 directories list Ethel Brown’s beauty shop at 133 Person, the same street as the Green Book listing. Brown’s Beauty Shop at that address is associated with Mrs. Ethel Harvey in 1948–49 and 1951. This is a strong business/address lead; the records do not by themselves prove that Brown and Harvey were the same person.",
+      "evidence": [
+        {
+          "year": "1937",
+          "page": 49,
+          "url": "https://archive.org/details/hillsfayettevill1937unse/page/n48/mode/1up"
+        },
+        {
+          "year": "1939",
+          "page": 53,
+          "url": "https://archive.org/details/hillsfayettevill1939unse/page/n52/mode/1up"
+        },
+        {
+          "year": "1948-49",
+          "page": 81,
+          "url": "https://archive.org/details/hillsfayettevill11hill/page/n80/mode/1up"
+        },
+        {
+          "year": "1951",
+          "page": 73,
+          "url": "https://archive.org/details/hillsfayettevill1951hill/page/n72/mode/1up"
+        }
+      ],
+      "present": "Person Street corridor; the directory suggests a shared commercial address with DeLuxe.",
+      "point": [
+        35.04878456,
+        -78.86719031
+      ],
+      "inst": ""
+    },
+    {
+      "id": "buster",
+      "title": "Big Buster’s Tavern / Cafe",
+      "category": "Dining & nightlife",
+      "address": "115 Gillespie Street",
+      "summary": "Amos DeVane appears as proprietor of Big Buster’s Cafe in 1937, 1939 and 1941; Fred McDonald appears in 1943. The guide calls it a tavern on Gillespie Street. The Silver Grill is listed at 115 Gillespie in 1946 and later years, a documented change of business at the same historic address—not proof of common ownership.",
+      "evidence": [
+        {
+          "year": "1937",
+          "page": 38,
+          "url": "https://archive.org/details/hillsfayettevill1937unse/page/n37/mode/1up"
+        },
+        {
+          "year": "1939",
+          "page": 42,
+          "url": "https://archive.org/details/hillsfayettevill1939unse/page/n41/mode/1up"
+        },
+        {
+          "year": "1941",
+          "page": 51,
+          "url": "https://archive.org/details/hillsfayettevill1941unse/page/n50/mode/1up"
+        },
+        {
+          "year": "1943",
+          "page": 54,
+          "url": "https://archive.org/details/hillsfayettevill00hill/page/n53/mode/1up"
+        },
+        {
+          "year": "1946",
+          "page": 637,
+          "url": "https://archive.org/details/hillsfayettevill46hill/page/n636/mode/1up"
+        }
+      ],
+      "present": "Gillespie Street downtown; shares the historical street number with Silver Grill.",
+      "point": [
+        35.05187005,
+        -78.878504
+      ],
+      "inst": "bustercafe"
+    },
+    {
+      "id": "mack",
+      "title": "Mack’s Barber Shop",
+      "category": "Personal care",
+      "address": "117 Gillespie Street",
+      "summary": "The 1939 directory identifies Franklin N. McKay as proprietor at 117 Gillespie. Its listing persists in the 1948–49 and 1951 directories. The Green Book gives that number in both 1946 and 1947. The directory places it beside the 115 Gillespie hospitality address and below Ethel’s shop.",
+      "evidence": [
+        {
+          "year": "1939",
+          "page": 163,
+          "url": "https://archive.org/details/hillsfayettevill1939unse/page/n162/mode/1up"
+        },
+        {
+          "year": "1948-49",
+          "page": 297,
+          "url": "https://archive.org/details/hillsfayettevill11hill/page/n296/mode/1up"
+        },
+        {
+          "year": "1951",
+          "page": 289,
+          "url": "https://archive.org/details/hillsfayettevill1951hill/page/n288/mode/1up"
+        }
+      ],
+      "present": "Gillespie Street downtown; investigate historic storefronts at 115–117.",
+      "point": [
+        35.05180844,
+        -78.87852135
+      ],
+      "inst": ""
+    },
+    {
+      "id": "ethel",
+      "title": "Ethel’s Beauty Shop",
+      "category": "Personal care",
+      "address": "117½ Gillespie Street",
+      "summary": "The 1943 directory identifies Ethel McMillan’s beauty shop at 117½ Gillespie; the 1946 and 1948–49 directories repeat the address. The guide names Ethel’s on Gillespie in 1946 and 1947. The half-number captures a commercial space not apparent from a street-only travel listing.",
+      "evidence": [
+        {
+          "year": "1943",
+          "page": 153,
+          "url": "https://archive.org/details/hillsfayettevill00hill/page/n152/mode/1up"
+        },
+        {
+          "year": "1946",
+          "page": 146,
+          "url": "https://archive.org/details/hillsfayettevill46hill/page/n145/mode/1up"
+        },
+        {
+          "year": "1948-49",
+          "page": 164,
+          "url": "https://archive.org/details/hillsfayettevill11hill/page/n163/mode/1up"
+        },
+        {
+          "year": "1951",
+          "page": 153,
+          "url": "https://archive.org/details/hillsfayettevill1951hill/page/n152/mode/1up"
+        }
+      ],
+      "present": "Gillespie Street downtown; no separate modern parcel assigned to the half-number.",
+      "point": [
+        35.05180844,
+        -78.87852135
+      ],
+      "inst": ""
+    },
+    {
+      "id": "mayflower",
+      "title": "Mayflower Grill",
+      "category": "Dining & nightlife",
+      "address": "506 Hillsboro Street",
+      "summary": "The 1943 directory names Arthur H. Jones and gives 506 Hillsboro. The Green Book lists the grill on N. Hillsboro in 1946, 1947 and 1956. The 1953 directory associates Winnie A. Leavy and Corrie A. with the grill in managerial roles; the records establish continuity of the name, not an unbroken chain of ownership.",
+      "evidence": [
+        {
+          "year": "1943",
+          "page": 297,
+          "url": "https://archive.org/details/hillsfayettevill00hill/page/n296/mode/1up"
+        },
+        {
+          "year": "1943",
+          "page": 716,
+          "url": "https://archive.org/details/hillsfayettevill00hill/page/n715/mode/1up"
+        },
+        {
+          "year": "1953",
+          "page": 289,
+          "url": "https://archive.org/details/hillsfayettevill1953hill/page/n288/mode/1up"
+        },
+        {
+          "year": "1953",
+          "page": 439,
+          "url": "https://archive.org/details/hillsfayettevill1953hill/page/n438/mode/1up"
+        }
+      ],
+      "present": "Historic Hillsboro Street corridor; address correspondence not verified.",
+      "point": [
+        35.06931863,
+        -78.88382236
+      ],
+      "inst": ""
+    },
+    {
+      "id": "jeffries",
+      "title": "Jeffries Garage",
+      "category": "Automotive & transport",
+      "address": "Blount Street / 112 Blount (later directory)",
+      "summary": "Richard D. Jeffries is associated with an auto-repair business at 120 W. Russell in the 1939 directory. The 1946/47 Green Book lists Jeffrie’s on Blount Street; the 1948–49 and 1951 directories list Jeffries Garage at 112 Blount. The address sequence is a lead for tracing the business, not proof of a move date.",
+      "evidence": [
+        {
+          "year": "1939",
+          "page": 143,
+          "url": "https://archive.org/details/hillsfayettevill1939unse/page/n142/mode/1up"
+        },
+        {
+          "year": "1939",
+          "page": 362,
+          "url": "https://archive.org/details/hillsfayettevill1939unse/page/n361/mode/1up"
+        },
+        {
+          "year": "1948-49",
+          "page": 646,
+          "url": "https://archive.org/details/hillsfayettevill11hill/page/n645/mode/1up"
+        },
+        {
+          "year": "1951",
+          "page": 661,
+          "url": "https://archive.org/details/hillsfayettevill1951hill/page/n660/mode/1up"
+        },
+        {
+          "year": "1954",
+          "page": 588,
+          "url": "https://archive.org/details/hillsfayettevill1954unse/page/n587/mode/1up"
+        }
+      ],
+      "present": "Blount Street corridor; verify historic numbering and former garage structure.",
+      "point": [
+        35.04744611,
+        -78.88534224
+      ],
+      "inst": ""
+    },
+    {
+      "id": "moore",
+      "title": "Moore’s Service Station",
+      "category": "Automotive & transport",
+      "address": "613 Ramsey Street",
+      "summary": "The original 1946 page and the 1947 dataset both give 613 Ramsey Street. A gas/service stop was one of the practical needs for motorists traveling through the segregated South. A proprietor or surviving building has not yet been verified.",
+      "evidence": [],
+      "present": "Ramsey Street corridor; address reference only.",
+      "point": [
+        35.06301485,
+        -78.87807345
+      ],
+      "inst": ""
+    },
+    {
+      "id": "fsu",
+      "title": "Fayetteville State Normal School",
+      "category": "Education",
+      "address": "Murchison Road / 1200 Murchison Road (dataset)",
+      "summary": "The 1946 guide also included a college directory, naming Fayetteville State Normal School; the selected 1947 records identify the school at 1200 Murchison. The local 1939 directory already calls it Fayetteville State Teachers College. These are different source conventions for the same institution, which continues as Fayetteville State University. The listing is educational, not evidence of a hotel.",
+      "evidence": [
+        {
+          "year": "1939",
+          "page": 102,
+          "url": "https://archive.org/details/hillsfayettevill1939unse/page/n101/mode/1up"
+        }
+      ],
+      "present": "Present-day Fayetteville State University; connect with state historical marker I-31.",
+      "point": [
+        35.07164338,
+        -78.89458535
+      ],
+      "inst": "fsu"
+    },
+    {
+      "id": "arthur",
+      "title": "Arthur’s Seafood Grill",
+      "category": "Dining & nightlife",
+      "address": "637 Person Street",
+      "summary": "The 1948–49 and 1951 directories name Arthur Williams at Arthur’s Sea Food Grill, 637 Person. In the 1956 and 1963–64 spreadsheet it appears as Arthur’s Seafood Grill. This is a direct name-and-address correspondence spanning the directory and the later travel guide.",
+      "evidence": [
+        {
+          "year": "1948-49",
+          "page": 35,
+          "url": "https://archive.org/details/hillsfayettevill11hill/page/n34/mode/1up"
+        },
+        {
+          "year": "1951",
+          "page": 27,
+          "url": "https://archive.org/details/hillsfayettevill1951hill/page/n26/mode/1up"
+        },
+        {
+          "year": "1953",
+          "page": 743,
+          "url": "https://archive.org/details/hillsfayettevill1953hill/page/n742/mode/1up"
+        }
+      ],
+      "present": "Person Street corridor; building survival and lot identity unverified.",
+      "point": [
+        35.04824982,
+        -78.86557131
+      ],
+      "inst": ""
+    },
+    {
+      "id": "silver",
+      "title": "Silver Grill",
+      "category": "Dining & nightlife",
+      "address": "115 Gillespie Street",
+      "summary": "The 1946 and 1948–49 directories list the Silver Grill at 115 Gillespie; the 1953 directory names Henry Willis and Hubert L. McFayden. The selected Green Book editions of 1956 and 1963–64 retain the same address. Earlier directories place Big Buster’s Cafe there; the sequence offers a way to study successive dining establishments without assuming continuity of ownership.",
+      "evidence": [
+        {
+          "year": "1946",
+          "page": 637,
+          "url": "https://archive.org/details/hillsfayettevill46hill/page/n636/mode/1up"
+        },
+        {
+          "year": "1948-49",
+          "page": 706,
+          "url": "https://archive.org/details/hillsfayettevill11hill/page/n705/mode/1up"
+        },
+        {
+          "year": "1953",
+          "page": 438,
+          "url": "https://archive.org/details/hillsfayettevill1953hill/page/n437/mode/1up"
+        }
+      ],
+      "present": "Downtown Gillespie Street; see Big Buster’s historical address connection.",
+      "point": [
+        35.05187005,
+        -78.878504
+      ],
+      "inst": ""
+    },
+    {
+      "id": "jones",
+      "title": "Jones Tourist Home",
+      "category": "Lodging & nightlife",
+      "address": "311 Moore Street",
+      "summary": "In 1939 Etta M. Smith is listed with boarding at 311 Moore. The 1943 classified directory names Jones Tourist Home there; the 1946 directory associates Etta M. with the tourist home and the 1951 and 1953 directories repeat the address. The guide records Jones Tourist Home in 1956 and 1963–64. The evidence invites more research into women’s boarding and lodging work.",
+      "evidence": [
+        {
+          "year": "1939",
+          "page": 241,
+          "url": "https://archive.org/details/hillsfayettevill1939unse/page/n240/mode/1up"
+        },
+        {
+          "year": "1943",
+          "page": 633,
+          "url": "https://archive.org/details/hillsfayettevill00hill/page/n632/mode/1up"
+        },
+        {
+          "year": "1946",
+          "page": 395,
+          "url": "https://archive.org/details/hillsfayettevill46hill/page/n394/mode/1up"
+        },
+        {
+          "year": "1951",
+          "page": 751,
+          "url": "https://archive.org/details/hillsfayettevill1951hill/page/n750/mode/1up"
+        },
+        {
+          "year": "1953",
+          "page": 445,
+          "url": "https://archive.org/details/hillsfayettevill1953hill/page/n444/mode/1up"
+        }
+      ],
+      "present": "Moore Street near the Bedford Inn corridor; present building unknown.",
+      "point": [
+        35.0605672,
+        -78.8799969
+      ],
+      "inst": ""
+    },
+    {
+      "id": "coral",
+      "title": "Coral Motor Court",
+      "category": "Lodging & nightlife",
+      "address": "U.S. 301, three miles south",
+      "summary": "The 1963–64 dataset records a motel three miles south on U.S. 301. This later roadside entry contrasts with earlier Moore and Gillespie Street lodging. Its exact historic highway alignment, parcel, and survival require corroboration.",
+      "evidence": [],
+      "present": "Approximate U.S. 301 corridor from the dataset; not a verified motel site.",
+      "point": [
+        34.9797781,
+        -78.90781568
+      ],
+      "inst": ""
+    },
+    {
+      "id": "king",
+      "title": "King Cole Motel",
+      "category": "Lodging & nightlife",
+      "address": "2418 Murchison Road",
+      "summary": "The 1963–64 spreadsheet records an advertisement for King Cole Motel at 2418 Murchison Road. The advertisement shows a later motor-court presence along the corridor north of the college; the original advertisement and motel building history need further review.",
+      "evidence": [],
+      "present": "Murchison Road; historic address reference, not verified surviving structure.",
+      "point": [
+        35.08790465,
+        -78.90762578
+      ],
+      "inst": ""
+    },
+    {
+      "id": "taxi",
+      "title": "Unnamed taxi service",
+      "category": "Automotive & transport",
+      "address": "Wood & Melvin (as transcribed)",
+      "summary": "One 1939 spreadsheet record names an unspecified taxi at Wood & Melvin. The coordinate is outside the Fayetteville city study area and the intersection has not been confirmed. Retained as a research lead, not mapped.",
+      "evidence": [],
+      "present": "Unresolved.",
+      "point": null,
+      "inst": ""
+    },
+    {
+      "id": "sims",
+      "title": "Mrs. Mary Sims tourist home",
+      "category": "Lodging & nightlife",
+      "address": "909 Fayetteville Road (as transcribed)",
+      "summary": "One 1939 spreadsheet row gives this name and address. The supplied coordinate is shared by several records well west of Fayetteville. The original edition must be checked for city assignment before this can be treated as a verified Fayetteville property.",
+      "evidence": [],
+      "present": "Unresolved city/address.",
+      "point": null,
+      "inst": ""
+    },
+    {
+      "id": "morris",
+      "title": "Mrs. S. A. Morris tourist home",
+      "category": "Lodging & nightlife",
+      "address": "902 Fayetteville Road (as transcribed)",
+      "summary": "One 1939 spreadsheet row gives this name and address. The supplied coordinate is shared by several records well west of Fayetteville. The original edition must be checked for city assignment before this can be treated as a verified Fayetteville property.",
+      "evidence": [],
+      "present": "Unresolved city/address.",
+      "point": null,
+      "inst": ""
+    },
+    {
+      "id": "odaniel",
+      "title": "Mrs. N. O’Daniel tourist home",
+      "category": "Lodging & nightlife",
+      "address": "1005 Fayetteville Road (as transcribed)",
+      "summary": "One 1939 spreadsheet row gives this name and address. The supplied coordinate is shared by several records well west of Fayetteville. The original edition must be checked for city assignment before this can be treated as a verified Fayetteville property.",
+      "evidence": [],
+      "present": "Unresolved city/address.",
+      "point": null,
+      "inst": ""
+    }
+  ],
+  "rows": [
+    {
+      "id": "66001",
+      "edition": "1939",
+      "year": "1939",
+      "business_name": "Delux Barber Shop",
+      "business_type": "Barber Shop",
+      "address": "",
+      "address2": "Person St.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "deluxe"
+    },
+    {
+      "id": "66002",
+      "edition": "1939",
+      "year": "1939",
+      "business_name": "Mrs. Brown Beauty Parlor",
+      "business_type": "Beauty Parlor",
+      "address": "",
+      "address2": "Person St.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Mrs. Brown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "brown"
+    },
+    {
+      "id": "66003",
+      "edition": "1939",
+      "year": "1939",
+      "business_name": "Bedford Inn",
+      "business_type": "Hotel",
+      "address": "203 Moore St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "bedford"
+    },
+    {
+      "id": "66004",
+      "edition": "1939",
+      "year": "1939",
+      "business_name": "Bedford Inn Tavern",
+      "business_type": "Tavern",
+      "address": "203 Moore St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "bedford"
+    },
+    {
+      "id": "66005",
+      "edition": "1939",
+      "year": "1939",
+      "business_name": "Big Buster Tavern",
+      "business_type": "Tavern",
+      "address": "",
+      "address2": "Gillespie St.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "buster"
+    },
+    {
+      "id": "66006",
+      "edition": "1939",
+      "year": "1939",
+      "business_name": "Restful Inn",
+      "business_type": "Tourist Home",
+      "address": "418 Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "restful"
+    },
+    {
+      "id": "66007",
+      "edition": "1939",
+      "year": "1939",
+      "business_name": "Unknown Taxi",
+      "business_type": "Taxi",
+      "address": "",
+      "address2": "Wood & Melvin",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "Coordinates in the spreadsheet fall well outside Fayetteville’s downtown. Intersection not resolved.",
+      "group": "taxi"
+    },
+    {
+      "id": "66009",
+      "edition": "1939",
+      "year": "1939",
+      "business_name": "Mrs. Mary Sims Tourist Home",
+      "business_type": "Tourist Home",
+      "address": "909 Fayetteville Rd.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Mrs. Mary Sims",
+      "owner_gender": "F",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "City assignment needs original edition review; the supplied point is west of Fayetteville.",
+      "group": "sims"
+    },
+    {
+      "id": "66010",
+      "edition": "1939",
+      "year": "1939",
+      "business_name": "Mrs. S. A. Morris Tourist Home",
+      "business_type": "Tourist Home",
+      "address": "902 Fayetteville Rd.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Mrs. S. A. Morris",
+      "owner_gender": "F",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "City assignment needs original edition review; the supplied point is west of Fayetteville.",
+      "group": "morris"
+    },
+    {
+      "id": "66011",
+      "edition": "1939",
+      "year": "1939",
+      "business_name": "Mrs. N. O'Daniel Tourist Home",
+      "business_type": "Tourist Home",
+      "address": "1005 Fayetteville Rd.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Mrs. N. O'Daniel",
+      "owner_gender": "F",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "City assignment needs original edition review; the supplied point is west of Fayetteville.",
+      "group": "odaniel"
+    },
+    {
+      "id": "1946-1",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Bedford Inn",
+      "business_type": "Hotel",
+      "address": "203 Moore St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "",
+      "group": "bedford"
+    },
+    {
+      "id": "1946-10",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Big Buster",
+      "business_type": "Tavern",
+      "address": "Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "",
+      "group": "buster"
+    },
+    {
+      "id": "1946-11",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Moore’s",
+      "business_type": "Service Station",
+      "address": "613 Ramsey St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "",
+      "group": "moore"
+    },
+    {
+      "id": "1946-12",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Jeffrie’s",
+      "business_type": "Garage",
+      "address": "Blount St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "",
+      "group": "jeffries"
+    },
+    {
+      "id": "1946-13",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Fayetteville State Normal School",
+      "business_type": "College",
+      "address": "",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 6 / PDF p. 8",
+      "research_note": "",
+      "group": "fsu"
+    },
+    {
+      "id": "1946-2",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Restful Inn",
+      "business_type": "Hotel",
+      "address": "418 Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "",
+      "group": "restful"
+    },
+    {
+      "id": "1946-3",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Mrs. L. McNeill",
+      "business_type": "Tourist Home",
+      "address": "418 Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "",
+      "group": "restful"
+    },
+    {
+      "id": "1946-4",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Mayflower Grill",
+      "business_type": "Restaurant",
+      "address": "N. Hillsboro St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "",
+      "group": "mayflower"
+    },
+    {
+      "id": "1946-5",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Mrs. Brown",
+      "business_type": "Beauty Parlor",
+      "address": "Person St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "",
+      "group": "brown"
+    },
+    {
+      "id": "1946-6",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Ethel’s",
+      "business_type": "Beauty Parlor",
+      "address": "Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "",
+      "group": "ethel"
+    },
+    {
+      "id": "1946-7",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "DeLuxr",
+      "business_type": "Barber Shop",
+      "address": "Pesno St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "Typographical errors as printed; 1939 and 1943 directories identify DeLuxe Barber Shop at 133 Person.",
+      "group": "deluxe"
+    },
+    {
+      "id": "1946-8",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Mack’s",
+      "business_type": "Barber Shop",
+      "address": "117 Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "",
+      "group": "mack"
+    },
+    {
+      "id": "1946-9",
+      "edition": "1946",
+      "year": "1946",
+      "business_name": "Bedford Inn",
+      "business_type": "Tavern",
+      "address": "203 Moore St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "",
+      "owner_gender": "",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "1946 original scan",
+      "source_page": "printed p. 65 / PDF p. 67",
+      "research_note": "",
+      "group": "bedford"
+    },
+    {
+      "id": "55822",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Mack's Barber Shop",
+      "business_type": "Barber Shop",
+      "address": "117 Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "mack"
+    },
+    {
+      "id": "55823",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Delux Barber Shop",
+      "business_type": "Barber Shop",
+      "address": "",
+      "address2": "Person St.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "changed from Deluxr. Changed from Pesno St.",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "deluxe"
+    },
+    {
+      "id": "55824",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Ethel’s Beauty Parlor",
+      "business_type": "Beauty Parlor",
+      "address": "",
+      "address2": "Gillespie St.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "ethel"
+    },
+    {
+      "id": "55825",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Mrs. Brown Beauty Parlor",
+      "business_type": "Beauty Parlor",
+      "address": "",
+      "address2": "Person St.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Mrs. Brown",
+      "owner_gender": "F",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "brown"
+    },
+    {
+      "id": "55826",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Jeffrie’s Garage",
+      "business_type": "Garage",
+      "address": "",
+      "address2": "Blount St.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "jeffries"
+    },
+    {
+      "id": "55827",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Fayetteville State Normal School",
+      "business_type": "College",
+      "address": "1200 Murchison Rd.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "Now Fayetteville State University",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "fsu"
+    },
+    {
+      "id": "55828",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Restful Inn",
+      "business_type": "Hotel",
+      "address": "418 Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "restful"
+    },
+    {
+      "id": "55829",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Bedford Inn",
+      "business_type": "Hotel",
+      "address": "203 Moore St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "bedford"
+    },
+    {
+      "id": "55830",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Moore’s Service Station",
+      "business_type": "Service Station",
+      "address": "613 Ramsey St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "moore"
+    },
+    {
+      "id": "55831",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Mayflower GriIl Restaurant",
+      "business_type": "Restaurant",
+      "address": "",
+      "address2": "N. Hillsboro St.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "mayflower"
+    },
+    {
+      "id": "55833",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Bedford Inn Tavern",
+      "business_type": "Tavern",
+      "address": "203 Moore St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "bedford"
+    },
+    {
+      "id": "55834",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Big Buster Tavern",
+      "business_type": "Tavern",
+      "address": "",
+      "address2": "Gillespie St.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "buster"
+    },
+    {
+      "id": "55835",
+      "edition": "1947",
+      "year": "1947",
+      "business_name": "Mrs. L. McNeill Tourist Home",
+      "business_type": "Tourist Home",
+      "address": "418 Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Mrs. L. McNeill",
+      "owner_gender": "F",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "restful"
+    },
+    {
+      "id": "20606",
+      "edition": "1956",
+      "year": "1956",
+      "business_name": "Arthur‘s Seafood Grill",
+      "business_type": "Restaurant",
+      "address": "637 Person St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "arthur"
+    },
+    {
+      "id": "20607",
+      "edition": "1956",
+      "year": "1956",
+      "business_name": "Mayflower GriIl Restaurant",
+      "business_type": "Restaurant",
+      "address": "",
+      "address2": "N. Hillsboro St.",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "mayflower"
+    },
+    {
+      "id": "20608",
+      "edition": "1956",
+      "year": "1956",
+      "business_name": "Silver Grill",
+      "business_type": "Restaurant",
+      "address": "115 Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "silver"
+    },
+    {
+      "id": "20609",
+      "edition": "1956",
+      "year": "1956",
+      "business_name": "Restful Inn",
+      "business_type": "Hotel",
+      "address": "1306 Fayetteville",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "Conflicting address: 1306 Fayetteville in the sheet, versus 418 Gillespie in earlier guides and directories. No separate pin or relocation claim.",
+      "group": "restful"
+    },
+    {
+      "id": "20610",
+      "edition": "1956",
+      "year": "1956",
+      "business_name": "Mrs. L. C. McNeil Tourist Home",
+      "business_type": "Tourist Home",
+      "address": "418 Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Mrs. L. C. McNeil",
+      "owner_gender": "F",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "restful"
+    },
+    {
+      "id": "20611",
+      "edition": "1956",
+      "year": "1956",
+      "business_name": "Jone's Tourist Home",
+      "business_type": "Tourist Home",
+      "address": "311 Moore St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "jones"
+    },
+    {
+      "id": "5184",
+      "edition": "1963-64",
+      "year": "1963",
+      "business_name": "Coral Motor Court",
+      "business_type": "Motel",
+      "address": "",
+      "address2": "U. S. 301",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "3 mi. South",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "coral"
+    },
+    {
+      "id": "5186",
+      "edition": "1963-64",
+      "year": "1963",
+      "business_name": "Arthur‘s Seafood Grill",
+      "business_type": "Restaurant",
+      "address": "637 Person St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "arthur"
+    },
+    {
+      "id": "5187",
+      "edition": "1963-64",
+      "year": "1963",
+      "business_name": "Silver Grill",
+      "business_type": "Restaurant",
+      "address": "115 Gillespie St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "silver"
+    },
+    {
+      "id": "5188",
+      "edition": "1963-64",
+      "year": "1963",
+      "business_name": "Jones Tourist Home",
+      "business_type": "Tourist Home",
+      "address": "311 Moore St.",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Listing",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "jones"
+    },
+    {
+      "id": "5193",
+      "edition": "1963-64",
+      "year": "1963",
+      "business_name": "King Cole Motel",
+      "business_type": "Motel",
+      "address": "2418 Murchison Rd",
+      "address2": "",
+      "city": "Fayetteville",
+      "state": "NC",
+      "owner_name": "Unknown",
+      "owner_gender": "Unknown",
+      "source_type": "Advertisement",
+      "book_notes": "",
+      "data_editor_notes": "",
+      "source": "Selected NC editions spreadsheet",
+      "source_page": "",
+      "research_note": "",
+      "group": "king"
+    }
+  ]
+}

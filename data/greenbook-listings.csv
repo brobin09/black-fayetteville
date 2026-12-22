@@ -1,0 +1,48 @@
+id,edition,year,business_name,business_type,address,address2,city,state,owner_name,owner_gender,source_type,book_notes,data_editor_notes,source,source_page,research_note,group
+66001,1939,1939,Delux Barber Shop,Barber Shop,,Person St.,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,deluxe
+66002,1939,1939,Mrs. Brown Beauty Parlor,Beauty Parlor,,Person St.,Fayetteville,NC,Mrs. Brown,Unknown,Listing,,,Selected NC editions spreadsheet,,,brown
+66003,1939,1939,Bedford Inn,Hotel,203 Moore St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,bedford
+66004,1939,1939,Bedford Inn Tavern,Tavern,203 Moore St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,bedford
+66005,1939,1939,Big Buster Tavern,Tavern,,Gillespie St.,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,buster
+66006,1939,1939,Restful Inn,Tourist Home,418 Gillespie St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,restful
+66007,1939,1939,Unknown Taxi,Taxi,,Wood & Melvin,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,Coordinates in the spreadsheet fall well outside Fayetteville’s downtown. Intersection not resolved.,taxi
+66009,1939,1939,Mrs. Mary Sims Tourist Home,Tourist Home,909 Fayetteville Rd.,,Fayetteville,NC,Mrs. Mary Sims,F,Listing,,,Selected NC editions spreadsheet,,City assignment needs original edition review; the supplied point is west of Fayetteville.,sims
+66010,1939,1939,Mrs. S. A. Morris Tourist Home,Tourist Home,902 Fayetteville Rd.,,Fayetteville,NC,Mrs. S. A. Morris,F,Listing,,,Selected NC editions spreadsheet,,City assignment needs original edition review; the supplied point is west of Fayetteville.,morris
+66011,1939,1939,Mrs. N. O'Daniel Tourist Home,Tourist Home,1005 Fayetteville Rd.,,Fayetteville,NC,Mrs. N. O'Daniel,F,Listing,,,Selected NC editions spreadsheet,,City assignment needs original edition review; the supplied point is west of Fayetteville.,odaniel
+1946-1,1946,1946,Bedford Inn,Hotel,203 Moore St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,,bedford
+1946-10,1946,1946,Big Buster,Tavern,Gillespie St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,,buster
+1946-11,1946,1946,Moore’s,Service Station,613 Ramsey St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,,moore
+1946-12,1946,1946,Jeffrie’s,Garage,Blount St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,,jeffries
+1946-13,1946,1946,Fayetteville State Normal School,College,,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 6 / PDF p. 8,,fsu
+1946-2,1946,1946,Restful Inn,Hotel,418 Gillespie St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,,restful
+1946-3,1946,1946,Mrs. L. McNeill,Tourist Home,418 Gillespie St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,,restful
+1946-4,1946,1946,Mayflower Grill,Restaurant,N. Hillsboro St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,,mayflower
+1946-5,1946,1946,Mrs. Brown,Beauty Parlor,Person St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,,brown
+1946-6,1946,1946,Ethel’s,Beauty Parlor,Gillespie St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,,ethel
+1946-7,1946,1946,DeLuxr,Barber Shop,Pesno St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,Typographical errors as printed; 1939 and 1943 directories identify DeLuxe Barber Shop at 133 Person.,deluxe
+1946-8,1946,1946,Mack’s,Barber Shop,117 Gillespie St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,,mack
+1946-9,1946,1946,Bedford Inn,Tavern,203 Moore St.,,Fayetteville,NC,,,Listing,,,1946 original scan,printed p. 65 / PDF p. 67,,bedford
+55822,1947,1947,Mack's Barber Shop,Barber Shop,117 Gillespie St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,mack
+55823,1947,1947,Delux Barber Shop,Barber Shop,,Person St.,Fayetteville,NC,Unknown,Unknown,Listing,,changed from Deluxr. Changed from Pesno St.,Selected NC editions spreadsheet,,,deluxe
+55824,1947,1947,Ethel’s Beauty Parlor,Beauty Parlor,,Gillespie St.,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,ethel
+55825,1947,1947,Mrs. Brown Beauty Parlor,Beauty Parlor,,Person St.,Fayetteville,NC,Mrs. Brown,F,Listing,,,Selected NC editions spreadsheet,,,brown
+55826,1947,1947,Jeffrie’s Garage,Garage,,Blount St.,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,jeffries
+55827,1947,1947,Fayetteville State Normal School,College,1200 Murchison Rd.,,Fayetteville,NC,Unknown,Unknown,Listing,,Now Fayetteville State University,Selected NC editions spreadsheet,,,fsu
+55828,1947,1947,Restful Inn,Hotel,418 Gillespie St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,restful
+55829,1947,1947,Bedford Inn,Hotel,203 Moore St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,bedford
+55830,1947,1947,Moore’s Service Station,Service Station,613 Ramsey St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,moore
+55831,1947,1947,Mayflower GriIl Restaurant,Restaurant,,N. Hillsboro St.,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,mayflower
+55833,1947,1947,Bedford Inn Tavern,Tavern,203 Moore St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,bedford
+55834,1947,1947,Big Buster Tavern,Tavern,,Gillespie St.,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,buster
+55835,1947,1947,Mrs. L. McNeill Tourist Home,Tourist Home,418 Gillespie St.,,Fayetteville,NC,Mrs. L. McNeill,F,Listing,,,Selected NC editions spreadsheet,,,restful
+20606,1956,1956,Arthur‘s Seafood Grill,Restaurant,637 Person St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,arthur
+20607,1956,1956,Mayflower GriIl Restaurant,Restaurant,,N. Hillsboro St.,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,mayflower
+20608,1956,1956,Silver Grill,Restaurant,115 Gillespie St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,silver
+20609,1956,1956,Restful Inn,Hotel,1306 Fayetteville,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,"Conflicting address: 1306 Fayetteville in the sheet, versus 418 Gillespie in earlier guides and directories. No separate pin or relocation claim.",restful
+20610,1956,1956,Mrs. L. C. McNeil Tourist Home,Tourist Home,418 Gillespie St.,,Fayetteville,NC,Mrs. L. C. McNeil,F,Listing,,,Selected NC editions spreadsheet,,,restful
+20611,1956,1956,Jone's Tourist Home,Tourist Home,311 Moore St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,jones
+5184,1963-64,1963,Coral Motor Court,Motel,,U. S. 301,Fayetteville,NC,Unknown,Unknown,Listing,3 mi. South,,Selected NC editions spreadsheet,,,coral
+5186,1963-64,1963,Arthur‘s Seafood Grill,Restaurant,637 Person St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,arthur
+5187,1963-64,1963,Silver Grill,Restaurant,115 Gillespie St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,silver
+5188,1963-64,1963,Jones Tourist Home,Tourist Home,311 Moore St.,,Fayetteville,NC,Unknown,Unknown,Listing,,,Selected NC editions spreadsheet,,,jones
+5193,1963-64,1963,King Cole Motel,Motel,2418 Murchison Rd,,Fayetteville,NC,Unknown,Unknown,Advertisement,,,Selected NC editions spreadsheet,,,king
