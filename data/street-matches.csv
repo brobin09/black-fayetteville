@@ -1,0 +1,829 @@
+historical_ocr_street,modern_tiger_name,method,candidate_entries,status
+Adam,Adam St,unique base name in study window,1,candidate corridor
+Alfalfa,Alfalfa St,unique base name in study window,31,candidate corridor
+Alfred,Alfred St,unique base name in study window,90,candidate corridor
+Ames,Ames St,unique base name in study window,57,candidate corridor
+Ann,Ann St,unique base name in study window,323,candidate corridor
+Armstrong,Armstrong St,unique base name in study window,4,candidate corridor
+Ashley,Ashley St,unique base name in study window,55,candidate corridor
+Baker,Baker St,unique base name in study window,1,candidate corridor
+Barge'S La,Barges Ln,normalized full name,4,candidate corridor
+Barges,Barges Ln,unique base name in study window,3,candidate corridor
+Barges La,Barges Ln,normalized full name,140,candidate corridor
+Barge’S La,Barges Ln,normalized full name,1,candidate corridor
+Barnes,Barnes St,unique base name in study window,86,candidate corridor
+Bell,Bell St,unique base name in study window,121,candidate corridor
+Bevil,Bevil St,unique base name in study window,1,candidate corridor
+Blount,Blount St,unique base name in study window,909,candidate corridor
+Blue,Blue St,unique base name in study window,119,candidate corridor
+Boss,Boss Dr,unique base name in study window,1,candidate corridor
+Boundary La,Boundary Ln,normalized full name,26,candidate corridor
+Boundary Lane,Boundary Ln,normalized full name,1,candidate corridor
+Bow,Bow St,unique base name in study window,3,candidate corridor
+Bradford,Bradford Ave,unique base name in study window,1,candidate corridor
+Bradford Av,Bradford Ave,normalized full name,7,candidate corridor
+Bragg,Bragg Blvd,unique base name in study window,2,candidate corridor
+Bragg Blvd,Bragg Blvd,normalized full name,106,candidate corridor
+Bryan,Bryan St,unique base name in study window,114,candidate corridor
+Bryant,Bryant Cir,unique base name in study window,2,candidate corridor
+Bullard,Bullard St,unique base name in study window,39,candidate corridor
+Bullock,Bullock St,unique base name in study window,3,candidate corridor
+Burgess,Burgess St,unique base name in study window,1,candidate corridor
+Buxton,Buxton Blvd,unique base name in study window,11,candidate corridor
+Buxton Blvd,Buxton Blvd,normalized full name,1,candidate corridor
+Camden Rd,Camden Rd,normalized full name,4,candidate corridor
+Campbell Av,Campbell Ave,normalized full name,134,candidate corridor
+Cape,Cape Ct,unique base name in study window,7,candidate corridor
+Cape Fear,Cape Fear Ave,unique base name in study window,6,candidate corridor
+Cape Fear Av,Cape Fear Ave,normalized full name,1,candidate corridor
+Carver,Carver St,unique base name in study window,11,candidate corridor
+Cedar,Cedar St,unique base name in study window,5,candidate corridor
+Cedar Creek Rd,Cedar Creek Rd,normalized full name,1,candidate corridor
+Center,Center St,unique base name in study window,10,candidate corridor
+Central,Central Dr,unique base name in study window,46,candidate corridor
+Central ',Central Dr,unique base name in study window,1,candidate corridor
+Chance,Chance St,unique base name in study window,162,candidate corridor
+Chase,Chase St,unique base name in study window,186,candidate corridor
+Chatham,Chatham St,unique base name in study window,262,candidate corridor
+Church,Church St,unique base name in study window,15,candidate corridor
+College,College St,unique base name in study window,4,candidate corridor
+Cool Spring,Cool Spring St,unique base name in study window,29,candidate corridor
+Council,Council St,unique base name in study window,10,candidate corridor
+Crawford,Crawford St,unique base name in study window,28,candidate corridor
+Crescent,Crescent Ave,unique base name in study window,1,candidate corridor
+Cross,Cross St,unique base name in study window,10,candidate corridor
+Currie,Currie St,unique base name in study window,40,candidate corridor
+Curtis,Curtis Ln,unique base name in study window,8,candidate corridor
+Davis Ct,Davis Ct,normalized full name,1,candidate corridor
+Devane,Devane St,unique base name in study window,1,candidate corridor
+Dick,Dick St,unique base name in study window,4,candidate corridor
+Drum Cir,Drum Cir,normalized full name,54,candidate corridor
+Dupont,Dupont St,unique base name in study window,42,candidate corridor
+Durham,Durham St,unique base name in study window,190,candidate corridor
+Durham ',Durham St,unique base name in study window,1,candidate corridor
+E Russell,E Russell St,unique base name in study window,76,candidate corridor
+Elizabeth,Elizabeth Dr,unique base name in study window,1,candidate corridor
+Ellington,Ellington St,unique base name in study window,1,candidate corridor
+Ellis,Ellis St,unique base name in study window,241,candidate corridor
+Emmett,Emmett St,unique base name in study window,74,candidate corridor
+F'Rink,Frink St,unique base name in study window,1,candidate corridor
+Filter Plant Dr,Filter Plant Dr,normalized full name,8,candidate corridor
+Fisher,Fisher St,unique base name in study window,138,candidate corridor
+Florence,Florence St,unique base name in study window,1,candidate corridor
+Frank,Frank St,unique base name in study window,9,candidate corridor
+Franklin,Franklin St,unique base name in study window,232,candidate corridor
+Frink,Frink St,unique base name in study window,448,candidate corridor
+Fuller,Fuller St,unique base name in study window,1,candidate corridor
+Gillespie,Gillespie St,unique base name in study window,484,candidate corridor
+Glidden,Glidden St,unique base name in study window,23,candidate corridor
+Grace,Grace Ave,unique base name in study window,3,candidate corridor
+Grace Av,Grace Ave,normalized full name,12,candidate corridor
+Gray,Gray St,unique base name in study window,59,candidate corridor
+Greenland,Greenland Dr,unique base name in study window,1,candidate corridor
+Greensboro,Greensboro St,unique base name in study window,4,candidate corridor
+Greer,Greer Ave,unique base name in study window,3,candidate corridor
+Greer Av,Greer Ave,normalized full name,41,candidate corridor
+Grove,Grove St,unique base name in study window,368,candidate corridor
+Guthrie,Guthrie St,unique base name in study window,324,candidate corridor
+Hale,Hale St,unique base name in study window,1,candidate corridor
+Harris,Harris St,unique base name in study window,2,candidate corridor
+Harrison,Harrison St,unique base name in study window,113,candidate corridor
+Harvey,Harvey Dr,unique base name in study window,37,candidate corridor
+Hastie Loop,Hastie Loop,normalized full name,176,candidate corridor
+Hawley,Hawley Ln,unique base name in study window,6,candidate corridor
+Hawley La,Hawley Ln,normalized full name,16,candidate corridor
+Hawthorne Rd,Hawthorne Rd,normalized full name,1,candidate corridor
+Hay,Hay St,unique base name in study window,3,candidate corridor
+Henderson,Henderson Ave,unique base name in study window,1,candidate corridor
+Henderson Av,Henderson Ave,normalized full name,3,candidate corridor
+Hill,Hill St,unique base name in study window,53,candidate corridor
+Hillsboro,Hillsboro St,unique base name in study window,453,candidate corridor
+Hillside Av,Hillside Ave,normalized full name,2,candidate corridor
+Holt -Williamson,Holt Williamson St,unique base name in study window,16,candidate corridor
+Holt Williamson,Holt Williamson St,unique base name in study window,4,candidate corridor
+Holt- Williamson,Holt Williamson St,unique base name in study window,6,candidate corridor
+Hubbard,Hubbard St,unique base name in study window,3,candidate corridor
+Humphrey,Humphrey Ln,unique base name in study window,3,candidate corridor
+Humphrey La,Humphrey Ln,normalized full name,83,candidate corridor
+Italy,Italy St,unique base name in study window,89,candidate corridor
+John,John St,unique base name in study window,1,candidate corridor
+Jones,Jones St,unique base name in study window,65,candidate corridor
+Julia,Julia St,unique base name in study window,58,candidate corridor
+Kyle,Kyle St,unique base name in study window,37,candidate corridor
+Lacy,Lacy St,unique base name in study window,11,candidate corridor
+Lakeland,Lakeland St,unique base name in study window,4,candidate corridor
+Lamon,Lamon St,unique base name in study window,29,candidate corridor
+Lincoln,Lincoln Dr,unique base name in study window,1,candidate corridor
+Lincoln Dr,Lincoln Dr,normalized full name,26,candidate corridor
+Locust,Locust St,unique base name in study window,6,candidate corridor
+Mann,Mann St,unique base name in study window,73,candidate corridor
+Marsh,Marsh St,unique base name in study window,4,candidate corridor
+Matthews,Matthews St,unique base name in study window,13,candidate corridor
+May,May St,unique base name in study window,1,candidate corridor
+Mcdaniel,McDaniel St,unique base name in study window,30,candidate corridor
+Mcduffie,McDuffie St,unique base name in study window,72,candidate corridor
+Mciver,McIver St,unique base name in study window,16,candidate corridor
+Mcmillan,McMillan St,unique base name in study window,79,candidate corridor
+Mechanic,Mechanic St,unique base name in study window,330,candidate corridor
+Meeting,Meeting St,unique base name in study window,58,candidate corridor
+Miller,Miller Ave,unique base name in study window,119,candidate corridor
+Miller',Miller Ave,unique base name in study window,1,candidate corridor
+Monagan,Monagan St,unique base name in study window,19,candidate corridor
+Moore,Moore St,unique base name in study window,548,candidate corridor
+Moore’,Moore St,unique base name in study window,1,candidate corridor
+Morganton Rd,Morganton Rd,normalized full name,1,candidate corridor
+Murchison,Murchison Rd,unique base name in study window,23,candidate corridor
+Murchison Rd,Murchison Rd,normalized full name,495,candidate corridor
+Murchison Rd ',Murchison Rd,normalized full name,2,candidate corridor
+N Broad,N Broad St,unique base name in study window,180,candidate corridor
+N Cool Spring,N Cool Spring St,unique base name in study window,88,candidate corridor
+N Kennedy,N Kennedy St,unique base name in study window,31,candidate corridor
+N King,N King St,unique base name in study window,77,candidate corridor
+N Race Path,N Racepath St,unique base name in study window,203,candidate corridor
+N. Broad,N Broad St,unique base name in study window,2,candidate corridor
+Newark,Newark Ave,unique base name in study window,22,candidate corridor
+Nimocks,Nimocks Ave,unique base name in study window,5,candidate corridor
+Nimocks Av,Nimocks Ave,normalized full name,22,candidate corridor
+Normal,Normal Ave,unique base name in study window,3,candidate corridor
+North,North St,unique base name in study window,561,candidate corridor
+North Broad,N Broad St,unique base name in study window,1,candidate corridor
+North King,N King St,unique base name in study window,1,candidate corridor
+North Race Path,N Racepath St,unique base name in study window,1,candidate corridor
+North',North St,unique base name in study window,1,candidate corridor
+Oakridge,Oakridge Ave,unique base name in study window,1,candidate corridor
+Oakridge Av,Oakridge Ave,normalized full name,12,candidate corridor
+Old,Old St,unique base name in study window,26,candidate corridor
+Old .Wilmington,Old Wilmington Rd,unique base name in study window,1,candidate corridor
+Old Wilmington,Old Wilmington Rd,unique base name in study window,15,candidate corridor
+Old Wilmington Rd,Old Wilmington Rd,normalized full name,482,candidate corridor
+Old Wilmington' Rd,Old Wilmington Rd,normalized full name,1,candidate corridor
+Old. Wilmington Rd,Old Wilmington Rd,normalized full name,1,candidate corridor
+Orange,Orange St,unique base name in study window,312,candidate corridor
+Park Av,Park Ave,normalized full name,2,candidate corridor
+Pearl,Pearl St,unique base name in study window,1,candidate corridor
+Pershing,Pershing St,unique base name in study window,51,candidate corridor
+Person,Person St,unique base name in study window,241,candidate corridor
+Philadelphia,Philadelphia St,unique base name in study window,18,candidate corridor
+Phillips,Phillips St,unique base name in study window,1,candidate corridor
+Pierce,Pierce St,unique base name in study window,15,candidate corridor
+Pine,Pine St,unique base name in study window,339,candidate corridor
+Pine ',Pine St,unique base name in study window,1,candidate corridor
+Pinecrest Dr,Pinecrest Dr,normalized full name,1,candidate corridor
+Pleasant,Pleasant Loop,unique base name in study window,1,candidate corridor
+Plum,Plum St,unique base name in study window,3,candidate corridor
+Plummer'S La,Plummers Ln,normalized full name,21,candidate corridor
+Plummers La,Plummers Ln,normalized full name,1,candidate corridor
+Plummer’S La,Plummers Ln,normalized full name,11,candidate corridor
+Poe,Poe St,unique base name in study window,102,candidate corridor
+Pope,Pope St,unique base name in study window,41,candidate corridor
+Powell,Powell St,unique base name in study window,13,candidate corridor
+Pugh,Pugh St,unique base name in study window,16,candidate corridor
+Raeford Rd,Raeford Rd,normalized full name,3,candidate corridor
+Raleigh,Raleigh St,unique base name in study window,11,candidate corridor
+Ram.Sey,Ramsey St,unique base name in study window,2,candidate corridor
+Ramsey,Ramsey St,unique base name in study window,692,candidate corridor
+Rankin,Rankin St,unique base name in study window,1,candidate corridor
+Ray Av,Ray Ave,normalized full name,2,candidate corridor
+Robeson,Robeson St,unique base name in study window,267,candidate corridor
+Robeson ',Robeson St,unique base name in study window,1,candidate corridor
+Rowan,Rowan St,unique base name in study window,280,candidate corridor
+S Broad,S Broad St,unique base name in study window,35,candidate corridor
+S C,S C St,unique base name in study window,2,candidate corridor
+S Cool Spring,S Cool Spring St,unique base name in study window,176,candidate corridor
+S Cool. Spring,S Cool Spring St,unique base name in study window,1,candidate corridor
+S Race Path,S Racepath St,unique base name in study window,2,candidate corridor
+S. Broad,S Broad St,unique base name in study window,1,candidate corridor
+Seabrook,Seabrook Rd,unique base name in study window,1,candidate corridor
+Seabrook Rd,Seabrook Rd,normalized full name,36,candidate corridor
+Silk La,Silk Ln,normalized full name,48,candidate corridor
+Silk La ',Silk Ln,normalized full name,1,candidate corridor
+Silk Lane,Silk Ln,normalized full name,1,candidate corridor
+Simmons,Simmons St,unique base name in study window,357,candidate corridor
+Simpson,Simpson St,unique base name in study window,258,candidate corridor
+Slater Av,Slater Ave,normalized full name,24,candidate corridor
+South C,S C St,unique base name in study window,24,candidate corridor
+South Cool Spring,S Cool Spring St,unique base name in study window,1,candidate corridor
+Southern Av,Southern Ave,normalized full name,12,candidate corridor
+Star,Star Ln,unique base name in study window,3,candidate corridor
+State Av,State Ave,normalized full name,9,candidate corridor
+Stevens,Stevens St,unique base name in study window,26,candidate corridor
+Stevens',Stevens St,unique base name in study window,1,candidate corridor
+Summit,Summit Ave,unique base name in study window,1,candidate corridor
+Tol'Ar,Tolar St,unique base name in study window,1,candidate corridor
+Tolar,Tolar St,unique base name in study window,178,candidate corridor
+Tolar ',Tolar St,unique base name in study window,1,candidate corridor
+Turner'S La,Turners Ln,normalized full name,38,candidate corridor
+Turner'S- La,Turners Ln,normalized full name,1,candidate corridor
+Turners La,Turners Ln,normalized full name,17,candidate corridor
+Turner’S La,Turners Ln,normalized full name,1,candidate corridor
+Turnpike,Turnpike Rd,unique base name in study window,12,candidate corridor
+Turnpike Rd,Turnpike Rd,normalized full name,112,candidate corridor
+Upton,Upton St,unique base name in study window,7,candidate corridor
+Vanstory,Vanstory St,unique base name in study window,551,candidate corridor
+Vine,Vine St,unique base name in study window,4,candidate corridor
+W Orange,W Orange St,unique base name in study window,1,candidate corridor
+W Rowan,W Rowan St,unique base name in study window,37,candidate corridor
+W Russell,W Russell St,unique base name in study window,124,candidate corridor
+Wall,Wall St,unique base name in study window,151,candidate corridor
+Ward,Ward Dr,unique base name in study window,99,candidate corridor
+Washington,Washington Dr,unique base name in study window,2,candidate corridor
+Washington Dr,Washington Dr,normalized full name,72,candidate corridor
+Webb,Webb St,unique base name in study window,62,candidate corridor
+Webb',Webb St,unique base name in study window,1,candidate corridor
+Weiss,Weiss Ave,unique base name in study window,13,candidate corridor
+Weiss Av,Weiss Ave,normalized full name,48,candidate corridor
+Williams,Williams St,unique base name in study window,486,candidate corridor
+Williston,Williston St,unique base name in study window,5,candidate corridor
+Wilmington,Wilmington Hwy,unique base name in study window,19,candidate corridor
+Winslow,Winslow St,unique base name in study window,324,candidate corridor
+Winslow ',Winslow St,unique base name in study window,1,candidate corridor
+Woodland Dr,Woodland Dr,normalized full name,3,candidate corridor
+Woodside,Woodside Ave,unique base name in study window,1,candidate corridor
+Woodside Av,Woodside Ave,normalized full name,8,candidate corridor
+Worth,Worth St,unique base name in study window,301,candidate corridor
+Wright,Wright St,unique base name in study window,5,candidate corridor
+A Ellis,,,1,unresolved
+A Greer Av,,,2,unresolved
+A North,,,1,unresolved
+A Turnpike Rd,,,1,unresolved
+Adam En,,,1,unresolved
+Adams,,,169,unresolved
+Adams Court,,,1,unresolved
+Adams Ct,,,27,unresolved
+Adams Treadwell Alice,,,1,unresolved
+Alexander,,,1,unresolved
+Alexandria,,,1,unresolved
+Alfal- Fa,,,1,unresolved
+Alford,,,10,unresolved
+Alfred Eastern Finance Corp,,,1,unresolved
+Aliens,,,1,unresolved
+Aliens Al,,,3,unresolved
+Allen,,,1,unresolved
+Allen Al,,,3,unresolved
+Allen'S Al,,,102,unresolved
+Allen'S Al Grissom Ernest W,,,1,unresolved
+Allen'S Al Pridgen Building,,,1,unresolved
+Allen'Sal,,,1,unresolved
+Allens Al,,,4,unresolved
+Allen’S,,,2,unresolved
+Allen’S Al,,,73,unresolved
+Allpn,,,1,unresolved
+Ann E,,,1,unresolved
+Ann O C,,,1,unresolved
+Anne,,,1,unresolved
+Ashely,,,1,unresolved
+Atkinson,,,2,unresolved
+Ba,,,1,unresolved
+Bard,,,1,unresolved
+Barges La J,,,1,unresolved
+Barges Rd,,,1,unresolved
+Barges To,,,1,unresolved
+Barnep,,,1,unresolved
+Barnie,,,1,unresolved
+Bass,,,1,unresolved
+Belle,,,1,unresolved
+Belvin,,,1,unresolved
+Beu,,,2,unresolved
+Bevijl,,,1,unresolved
+Bevill,,,33,unresolved
+Beviu,,,1,unresolved
+Bevul,,,2,unresolved
+Blaunt,,,1,unresolved
+Bloiint,,,1,unresolved
+Bloimt,,,3,unresolved
+Blonnt,,,1,unresolved
+Blouid,,,1,unresolved
+Blount Al,,,7,unresolved
+Blount P,,,1,unresolved
+Blount'S,,,1,unresolved
+Blount'S Al,,,2,unresolved
+Blunt,,,2,unresolved
+Booges La,,,1,unresolved
+Booker,,,56,unresolved
+Boone,,,3,unresolved
+Boundaryla,,,1,unresolved
+Boundery La,,,1,unresolved
+Boundry La,,,3,unresolved
+Brady,,,2,unresolved
+Brag,,,1,unresolved
+Bragg Talvd,,,1,unresolved
+Brandt La,,,78,unresolved
+Broad,,,8,unresolved
+Broughton Loop,,,1,unresolved
+Bryon,,,1,unresolved
+Buuard,,,5,unresolved
+Bxiaesaa,,,1,unresolved
+Cafe Fear Ct,,,1,unresolved
+Campbell,,,16,unresolved
+Camphell,,,1,unresolved
+Camptaell Av,,,1,unresolved
+Cape Fear Court,,,31,unresolved
+Cape Fear Ct,,,203,unresolved
+Cape Fear Ct ',,,1,unresolved
+Cape Fear Ct Apts,,,1,unresolved
+Cape Fearl,,,1,unresolved
+Carmen,,,12,unresolved
+Carrie,,,1,unresolved
+Carver N C,,,1,unresolved
+Cas- Well,,,1,unresolved
+Caswell,,,93,unresolved
+Cembell Av,,,1,unresolved
+Cftd Wilmington Rd,,,1,unresolved
+Chas,,,1,unresolved
+Chat- Ham,,,3,unresolved
+Chatam,,,1,unresolved
+Chatham I,,,2,unresolved
+China,,,1,unresolved
+Chsince,,,1,unresolved
+Cimiberland,,,1,unresolved
+Clark Bottom,,,2,unresolved
+Clark'S Bot- Tom,,,1,unresolved
+Clark'S Bottom,,,32,unresolved
+Clarks Bottom,,,5,unresolved
+Cocoon,,,2,unresolved
+Cole,,,154,unresolved
+Cole ',,,1,unresolved
+Cole I,,,1,unresolved
+College Heights,,,1,unresolved
+College Hts,,,2,unresolved
+Collier Dr,,,69,unresolved
+Colored,,,1,unresolved
+Coluer,,,1,unresolved
+Coluer Dr,,,2,unresolved
+Cool,,,3,unresolved
+Cool Spring La,,,1,unresolved
+Cool Springs,,,2,unresolved
+Cope Fear Ct,,,1,unresolved
+Couier Dr,,,1,unresolved
+Courtesy Al,,,1,unresolved
+Creek Cir,,,1,unresolved
+Cross Creek Ct,,,1,unresolved
+Culbreth,,,6,unresolved
+Cum- Berland,,,1,unresolved
+Cumber- Land,,,2,unresolved
+Cumberjand,,,1,unresolved
+Cumberland,,,265,unresolved
+Cumberland ',,,1,unresolved
+Cumbert,,,1,unresolved
+Currle,,,1,unresolved
+Curtis Dr,,,1,unresolved
+Davie,,,102,unresolved
+Davis,,,9,unresolved
+Do Vie,,,2,unresolved
+Dovie,,,1,unresolved
+Downing,,,5,unresolved
+Downing Av,,,1,unresolved
+Drimi Cir,,,1,unresolved
+Driun Cir,,,1,unresolved
+Driver,,,31,unresolved
+Drug Cir,,,1,unresolved
+Drum Clr,,,1,unresolved
+Dsivie,,,1,unresolved
+Dunn Cir,,,1,unresolved
+Dur- Ham,,,4,unresolved
+Durham Av,,,1,unresolved
+E Clarendon,,,1,unresolved
+E College Dr,,,1,unresolved
+E Collier Dr,,,5,unresolved
+E Rus- Sell,,,1,unresolved
+E'Couier Dr,,,1,unresolved
+Eamsey,,,1,unresolved
+Edvpards,,,1,unresolved
+Ehirham,,,1,unresolved
+El- Liott,,,1,unresolved
+Elhs,,,1,unresolved
+Elliott,,,139,unresolved
+Eluott,,,4,unresolved
+Elus,,,6,unresolved
+Emmet,,,2,unresolved
+Emmitt,,,3,unresolved
+Eowan,,,1,unresolved
+Euiott,,,1,unresolved
+Euis,,,3,unresolved
+Evan'S Ct,,,1,unresolved
+Evans,,,98,unresolved
+Evans Av,,,3,unresolved
+Evans Ct,,,98,unresolved
+Evens Ct,,,1,unresolved
+Finch,,,1,unresolved
+Fishfer,,,1,unresolved
+Foe,,,1,unresolved
+Fountain Head,,,6,unresolved
+Frink Building,,,1,unresolved
+Frink I,,,1,unresolved
+Frink N,,,1,unresolved
+Frink U,,,1,unresolved
+Frobe,,,1,unresolved
+Frohc,,,2,unresolved
+Frolic,,,207,unresolved
+Frolic I,,,1,unresolved
+Front,,,1,unresolved
+Ft Bragg Blvd,,,5,unresolved
+Ft Bragg Rd,,,1,unresolved
+Futer Plant Dr,,,1,unresolved
+Fvolic,,,1,unresolved
+Geer,,,1,unresolved
+Gill,,,1,unresolved
+Gill Al,,,39,unresolved
+Gill Av,,,1,unresolved
+Gill- Espie,,,1,unresolved
+Gillespie A,,,1,unresolved
+Gillespie Al,,,2,unresolved
+Gillespie Extn,,,2,unresolved
+Gillespie I,,,1,unresolved
+Gillespie S,,,1,unresolved
+Gillespip,,,1,unresolved
+Gillispie,,,1,unresolved
+Giuespie,,,2,unresolved
+Glitten,,,1,unresolved
+Godfrey,,,3,unresolved
+Gorham'S Al,,,22,unresolved
+Gorhams Al,,,1,unresolved
+Gorham’S,,,1,unresolved
+Gorham’S Al,,,29,unresolved
+Green Av,,,1,unresolved
+Greens- Boro,,,1,unresolved
+Grill Av,,,1,unresolved
+Gui Al,,,1,unresolved
+Gulespie,,,6,unresolved
+Gurthie,,,1,unresolved
+Gurthle,,,1,unresolved
+Gurthrie,,,1,unresolved
+Guth- Rie,,,1,unresolved
+Gutherie,,,2,unresolved
+Guthery,,,2,unresolved
+Guthie,,,1,unresolved
+Guthrue,,,1,unresolved
+Hanover,,,6,unresolved
+Harriison,,,1,unresolved
+Harrington Av,,,1,unresolved
+Hartie Loop,,,3,unresolved
+Hastie Look,,,2,unresolved
+Hastie Loop Woods Cafe,,,1,unresolved
+Hastie Uoop,,,1,unresolved
+Hastings Loop,,,1,unresolved
+Hastle Loop,,,1,unresolved
+Hasty Loop,,,4,unresolved
+Hatwood,,,18,unresolved
+Hatwood La,,,2,unresolved
+Herring,,,6,unresolved
+Hills Boro,,,1,unresolved
+Hills- Boro,,,6,unresolved
+Hillsboro A,,,1,unresolved
+Hillsboro F,,,1,unresolved
+Hillsboro I,,,1,unresolved
+Hillsboro Rd,,,2,unresolved
+Hillstaoro,,,1,unresolved
+Hiusboro,,,3,unresolved
+Ho It- Williamson,,,1,unresolved
+Holt,,,1,unresolved
+Holt -William Son,,,1,unresolved
+Holt-Williamison,,,1,unresolved
+Holt-Williamsoh,,,1,unresolved
+Holt-Williamson,,,26,unresolved
+Holt-Wiuiamson,,,2,unresolved
+Holt-Wlmsn,,,4,unresolved
+Holt-Wmsn,,,1,unresolved
+Holt-Wuliam,,,1,unresolved
+Holt-Wuliamson,,,1,unresolved
+Holtwilliamson,,,2,unresolved
+Holtwoods La,,,1,unresolved
+Hostie Loop,,,3,unresolved
+Hul,,,1,unresolved
+Hulsboro,,,6,unresolved
+Humph',,,1,unresolved
+Humphery La,,,1,unresolved
+Humphrey Av,,,1,unresolved
+Humphreyla,,,2,unresolved
+Hunter'S La,,,1,unresolved
+Hurphrey La,,,1,unresolved
+Ifrolic,,,1,unresolved
+Ijewark,,,1,unresolved
+Ikyie,,,1,unresolved
+Inc Iver,,,1,unresolved
+Is Robeson,,,1,unresolved
+Isforth,,,1,unresolved
+Jackson,,,7,unresolved
+Jackson Av,,,13,unresolved
+Jefferson,,,6,unresolved
+Julie,,,1,unresolved
+K Broad,,,1,unresolved
+Kamsey,,,1,unresolved
+Kennedy,,,6,unresolved
+Kort,,,12,unresolved
+Kyle --Ida,,,1,unresolved
+Lacey,,,1,unresolved
+Lafayette,,,7,unresolved
+Lakedale Av,,,1,unresolved
+Lakeland Aiv,,,1,unresolved
+Lakeland Av,,,18,unresolved
+Lakelandav,,,1,unresolved
+Laman,,,2,unresolved
+Line Dr,,,1,unresolved
+Lumberton,,,4,unresolved
+Lumberton Rd,,,25,unresolved
+Luvenia,,,1,unresolved
+M Cumberland,,,1,unresolved
+Main,,,2,unresolved
+Mann I,,,1,unresolved
+Margan,,,1,unresolved
+Massette,,,1,unresolved
+Matthew,,,1,unresolved
+Mc,,,1,unresolved
+Mc Kethan Al,,,1,unresolved
+Mc- Kethan,,,1,unresolved
+Mccoy,,,5,unresolved
+Mcduffle,,,1,unresolved
+Mcfver,,,1,unresolved
+Mckathan,,,1,unresolved
+Mckay,,,50,unresolved
+Mckeathan,,,2,unresolved
+Mckeever,,,1,unresolved
+Mcketban,,,1,unresolved
+Mcketban Al,,,2,unresolved
+Mcketh- An Al,,,1,unresolved
+Mckethan,,,47,unresolved
+Mckethan Al,,,28,unresolved
+Mckethan Av,,,1,unresolved
+Mckethaw,,,1,unresolved
+Mckever,,,2,unresolved
+Mckiver,,,1,unresolved
+Mckoy,,,1,unresolved
+Mclean,,,17,unresolved
+Mclvar,,,1,unresolved
+Mclver,,,641,unresolved
+Mclver ',,,1,unresolved
+Mcmil- Lan,,,1,unresolved
+Mcmillian,,,31,unresolved
+Mcmillon,,,1,unresolved
+Mcmiuan,,,1,unresolved
+Mcmulan,,,1,unresolved
+Mcneil,,,1,unresolved
+Mcquer,,,1,unresolved
+Mctver,,,1,unresolved
+Mdkethan,,,1,unresolved
+Mdver,,,2,unresolved
+Mechanic Mcdonnell Annie Sten,,,1,unresolved
+Mechanic Osoh,,,1,unresolved
+Mechanic Pi,,,1,unresolved
+Mekeever,,,1,unresolved
+Melver,,,14,unresolved
+Meredith,,,74,unresolved
+Mliott,,,1,unresolved
+Monaean,,,1,unresolved
+Monagan Wilkinson Bruce A,,,1,unresolved
+Moon,,,2,unresolved
+Moore Ao,,,1,unresolved
+Moore E,,,1,unresolved
+Moore Mcbuie Addie Nurse,,,1,unresolved
+Moose,,,1,unresolved
+Morgan,,,179,unresolved
+Morgan I,,,1,unresolved
+Morgan Rd,,,2,unresolved
+Morgantown Rd,,,1,unresolved
+Morgsm,,,1,unresolved
+Morningside,,,1,unresolved
+Morningside Dr,,,1,unresolved
+Mosette,,,1,unresolved
+Mossette,,,30,unresolved
+Mossotte,,,1,unresolved
+Mount,,,1,unresolved
+Mozella,,,1,unresolved
+Mumford,,,26,unresolved
+Mumford D,,,1,unresolved
+Mumford E,,,1,unresolved
+Mumford Oro,,,1,unresolved
+Mumford Y,,,2,unresolved
+Mur- Chison Rd,,,1,unresolved
+Murcherson Rd,,,2,unresolved
+Murchi- Son Rd,,,1,unresolved
+Murchi- Sonrd,,,1,unresolved
+Murchinson,,,1,unresolved
+Murchinson Rd,,,3,unresolved
+Murchisonrd,,,1,unresolved
+Murchisor Rd,,,1,unresolved
+Murchisun Rd,,,1,unresolved
+Murchlson Rd,,,7,unresolved
+Murcliison Rd,,,2,unresolved
+Murehison Rd,,,4,unresolved
+Murthison Rd,,,1,unresolved
+N Atchinson,,,1,unresolved
+N Atkinson,,,24,unresolved
+N Cold Spring,,,1,unresolved
+N Cool,,,8,unresolved
+N Cool Springyarborough Hotel,,,1,unresolved
+N Davis,,,6,unresolved
+N Eling,,,1,unresolved
+N Keirnedy,,,1,unresolved
+N Mclver,,,1,unresolved
+N Park Av,,,12,unresolved
+N Race,,,12,unresolved
+N Roberts,,,1,unresolved
+N Robeson,,,82,unresolved
+N Rowan,,,1,unresolved
+Nemocks Av,,,1,unresolved
+New,,,3,unresolved
+New Bern,,,18,unresolved
+New Bern Av,,,1,unresolved
+New York,,,2,unresolved
+Nimrocks,,,1,unresolved
+North Board,,,1,unresolved
+North Extn,,,1,unresolved
+Oak Ridge,,,2,unresolved
+Oak Ridge Av,,,1,unresolved
+Oillespie,,,1,unresolved
+Old Lumberton,,,3,unresolved
+Old Lumberton Rd,,,8,unresolved
+Old Plank Rd,,,109,unresolved
+Old Wihnington Rd,,,1,unresolved
+Old Wil- Mingtonrd,,,3,unresolved
+Old Wilgnmiton Rd,,,1,unresolved
+Old Wilming- Tonrd,,,6,unresolved
+Old Wilmingtoi Rd,,,1,unresolved
+Old Wilmington Id,,,1,unresolved
+Old Wilmington Pi,,,1,unresolved
+Old Wilmington Rd V,,,1,unresolved
+Old Wilmingtonrd,,,46,unresolved
+Old Wilmingtor Rd,,,1,unresolved
+Old Winmington Rd,,,2,unresolved
+Old Wlmngtn Rd,,,2,unresolved
+Old Wmgt Rd,,,5,unresolved
+Old Wumington Rd,,,7,unresolved
+Or- Ange,,,1,unresolved
+Orange Cir,,,1,unresolved
+Orsinge,,,1,unresolved
+Outhrie,,,1,unresolved
+Owens,,,1,unresolved
+Pear,,,1,unresolved
+Per,,,1,unresolved
+Perry,,,1,unresolved
+Perry Av,,,13,unresolved
+Person Old Huske,,,1,unresolved
+Phila,,,1,unresolved
+Phila-J,,,1,unresolved
+Phuadelphia,,,1,unresolved
+Pine Crest,,,1,unresolved
+Pine Sharpley Annie,,,1,unresolved
+Pino,,,1,unresolved
+Place,,,1,unresolved
+Pleasant Veiw Cir,,,1,unresolved
+Pleasant View Cir,,,5,unresolved
+Pleasantville,,,1,unresolved
+Plount,,,1,unresolved
+Plummfr'S La,,,1,unresolved
+Plupimer'S La,,,1,unresolved
+Plymouth La,,,1,unresolved
+Prink,,,10,unresolved
+Prolic,,,1,unresolved
+Pyle,,,1,unresolved
+Rabisey,,,1,unresolved
+Race Path,,,9,unresolved
+Race Path Av,,,1,unresolved
+Race Path N,,,1,unresolved
+Rachel,,,121,unresolved
+Ram- Sey,,,5,unresolved
+Ramsey I,,,1,unresolved
+Ramsey La,,,7,unresolved
+Ramsey T,,,1,unresolved
+Reel,,,1,unresolved
+Remsey,,,1,unresolved
+Renson,,,1,unresolved
+Roberson,,,7,unresolved
+Roberts,,,1,unresolved
+Robeson Building,,,1,unresolved
+Robeson D,,,1,unresolved
+Robeson Meats,,,1,unresolved
+Robinson,,,13,unresolved
+Robison,,,1,unresolved
+Romeson,,,1,unresolved
+Rope,,,1,unresolved
+Rose,,,1,unresolved
+Rose Hill Rd,,,4,unresolved
+Rose Hiu Rd,,,2,unresolved
+Rose'S Al,,,2,unresolved
+Ross,,,41,unresolved
+Rowan Gillis Daisy,,,1,unresolved
+Rsimsey,,,1,unresolved
+Russell,,,11,unresolved
+S At- Kinson,,,1,unresolved
+S Atkin- Son,,,1,unresolved
+S Atkinson,,,73,unresolved
+S Blount,,,1,unresolved
+S Cameron,,,1,unresolved
+S Carbaro,,,1,unresolved
+S Cool,,,11,unresolved
+S Cool Springs,,,1,unresolved
+S Davis,,,8,unresolved
+S Dobeson,,,1,unresolved
+S Eobeson,,,1,unresolved
+S Mclver,,,1,unresolved
+S Moore,,,1,unresolved
+S Murchison Rd,,,1,unresolved
+S Person,,,1,unresolved
+S Robe- Son,,,1,unresolved
+S Roberson,,,1,unresolved
+S Robescn,,,1,unresolved
+S Robeson,,,458,unresolved
+S Robeson I,,,2,unresolved
+S Shuford,,,1,unresolved
+S Water,,,2,unresolved
+Scarbbro,,,1,unresolved
+Scarboro,,,57,unresolved
+Searbrook,,,2,unresolved
+Searbrook Rd,,,31,unresolved
+Shater,,,1,unresolved
+Shoot,,,1,unresolved
+Short,,,1,unresolved
+Shufford,,,1,unresolved
+Shuford,,,57,unresolved
+Shxiford,,,1,unresolved
+Simmon,,,4,unresolved
+Simp- Son,,,1,unresolved
+Simpsoii,,,1,unresolved
+Simpson Av,,,1,unresolved
+Sinunons,,,1,unresolved
+Smith,,,182,unresolved
+Smith Pi,,,15,unresolved
+Sniith,,,1,unresolved
+South Atkinson,,,1,unresolved
+South Robeson,,,1,unresolved
+Southern Ay,,,1,unresolved
+Sowan,,,1,unresolved
+Star Ai,,,1,unresolved
+Star Al,,,47,unresolved
+Star Rd,,,1,unresolved
+Suk La,,,1,unresolved
+Summitt,,,1,unresolved
+Tblar,,,1,unresolved
+Terrell'S La,,,1,unresolved
+Terrell’S,,,2,unresolved
+Terrell’S Ha,,,1,unresolved
+Terrell’S La,,,34,unresolved
+Terrill’S La,,,1,unresolved
+Tobe,,,1,unresolved
+Tolar Wagner J Eliz,,,1,unresolved
+Tunpike Rd,,,1,unresolved
+Tunrpike Rd,,,1,unresolved
+Turn- Er'Sla,,,1,unresolved
+Turne-'S La,,,1,unresolved
+Turner,,,1,unresolved
+Turner Av,,,7,unresolved
+Turner La,,,5,unresolved
+Turner'Sla,,,1,unresolved
+Turnerk'S La,,,1,unresolved
+Turnpike Fd,,,1,unresolved
+Turnpikerd,,,1,unresolved
+Uape Fear,,,1,unresolved
+Underwood,,,35,unresolved
+Up- Ton,,,1,unresolved
+Vamn Av,,,1,unresolved
+Van- Story,,,5,unresolved
+Van- Tory,,,1,unresolved
+Vann,,,8,unresolved
+Vann Av,,,18,unresolved
+Vann Sv,,,1,unresolved
+Vanstory K,,,1,unresolved
+Vanstory T,,,1,unresolved
+Vsmstory,,,1,unresolved
+W Ftowan,,,1,unresolved
+W Rachel,,,1,unresolved
+W Robert,,,1,unresolved
+W Rowan J,,,1,unresolved
+Walters,,,35,unresolved
+Washin,,,1,unresolved
+Washing- Tondr,,,1,unresolved
+Washington Av,,,9,unresolved
+Washington Park,,,2,unresolved
+Washington Pk,,,2,unresolved
+Washingtonsq,,,1,unresolved
+Washn Dr,,,10,unresolved
+Water,,,2,unresolved
+Watson,,,8,unresolved
+Wau,,,2,unresolved
+Wciver,,,1,unresolved
+Wcrth,,,1,unresolved
+Webb Ulccraney Julius J,,,1,unresolved
+Wiess Av,,,2,unresolved
+Wil- Liams,,,1,unresolved
+Wilhams,,,2,unresolved
+Wiliams,,,1,unresolved
+Wiliiams,,,1,unresolved
+William,,,2,unresolved
+Williams I,,,1,unresolved
+Williams Meats,,,1,unresolved
+Willmington Rd,,,1,unresolved
+Wilming- Tonrd,,,2,unresolved
+Wilmington Rd,,,286,unresolved
+Wilmingtonrd,,,5,unresolved
+Wilmingtpn Rd,,,1,unresolved
+Wiluams,,,1,unresolved
+Win,,,1,unresolved
+Wins- Low,,,1,unresolved
+Winsiow,,,1,unresolved
+Winslov,,,1,unresolved
+Winstow,,,1,unresolved
+Wiuiams,,,3,unresolved
+Wiuiston,,,1,unresolved
+Wood- Side Av,,,1,unresolved
+Wuliams,,,4,unresolved
+Yanstory,,,2,unresolved

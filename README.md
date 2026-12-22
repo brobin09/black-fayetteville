@@ -27,6 +27,9 @@ Then visit http://localhost:8000/. There is no build dependency or network requi
 | index.html | Exhibition, archive overview and documentary trends |
 | archive.html | Full candidate directory search and compact newspaper page keyword search |
 | directories.html | Edition volumes, comparative occupation signals, and later possible matches |
+| map.html | Interactive TIGER/Line corridor map with year, occupation, comparison, and 1924 guide layers |
+| terrain.html | 3D modern elevation viewer using public Terrarium tiles and directory-linked roads |
+| historical-maps.html | Historical USGS catalog and external cartographic collections; 1924 guide map |
 | streets.html | Ranked street listing, 100-block counts, numbered address histories and edition filters |
 | guide.html | 1924 street-guide descriptions and printed relationship explorer |
 | institutions.html | Six curated institution research files plus keyword explorer |
@@ -38,7 +41,10 @@ Then visit http://localhost:8000/. There is no build dependency or network requi
 ### Interpretation and reconstruction limits
 Explicit historical racial classifications do not establish self-identification. Surname continuations, occupation groups, housing/rooming indicators, and streets are OCR-derived candidates that may contain substantial errors. No inferred race assignments are made for the unmarked volumes. A repeated house number is not evidence of the same structure or individual; h/r syntax does not establish property ownership.
 
-This is not yet a geocoded historical atlas: the street atlas represents addresses and blocks, and the guide explorer represents printed relationships. No invented pins, census estimates, historical neighborhood boundaries, building footprints, or 3D terrain are included. Modern map links are lookup aids only. A separate GIS and archival verification phase is needed for such features.
+### Spatial edition
+The interactive map packages the actual 2024 US Census TIGER/Line Roads for Cumberland County (FIPS 37051), filtered to the Fayetteville study window. The reproducible matching script assigns 243 OCR street strings (17,178 numbered-address candidates) to normalized modern road names or a unique modern base name in the study window. 6,161 numbered-address candidates remain unresolved. Eighty-six 1924 street-guide descriptions have candidate modern matches. Name-only matches are leads, not proven historical alignments. Counts are not persons, population, verified employment, or ownership. The map has a locally stored road network plus optional OpenStreetMap/USGS modern base tiles. Rebuild with `python3 tools/build_spatial.py /path/to/tl_2024_37051_roads.zip` (requires pyshp); source [TIGER/Line Roads](https://www2.census.gov/geo/tiger/TIGER2024/ROADS/tl_2024_37051_roads.zip). Match table: `data/street-matches.csv`. Leaflet is bundled under its BSD license.
+
+The 3D terrain page samples live public AWS Open Data Terrarium elevation tiles; it shows modern elevation and candidate street corridors, not historical building heights. External services may fail or be unavailable offline. The map room queries the USGS National Map historical catalog and links to original map files and the Library of Congress Sanborn collection. Historical scans have not been rectified into a local georeferenced overlay. No historic parcel points, census estimates or invented neighborhood boundaries are presented.
 
 Some newspaper date folders contain grouped PDF pages rather than an original issue PDF; sequence page references use the source filename convention. Brief OCR windows can combine newspaper columns; keyword signals are not verified headlines or article counts. The index is compact, not full-text.
 
@@ -48,4 +54,4 @@ Directories: Hill Directory Company, supplied Internet Archive PDFs. Use the sou
 ### Rebuild and tests
 `tools/rebuild.py` accepts two directory paths, plus an optional scratch directory. It calls Poppler pdftotext and builds the public data. The site includes no full OCR dumps. Selected scan images are already included in the project. Run `node tools/test.js` for the static render and evidence smoke tests; run `node --check app.js` for syntax verification. Browser UI preview was not available because the browser's policy blocks local file preview; static render tests were executed instead.
 
-For future expansion, prioritize a reviewed directory extraction and entity resolution pass, historical street centerlines and address geocoding, historic USGS map overlays, census evidence, and georeferenced scans.
+For future expansion, prioritize reviewed directory extraction, entity resolution, verified historical address geocoding, rectified Sanborn and USGS map overlays, historical census evidence, and building footprints.
