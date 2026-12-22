@@ -36,7 +36,12 @@ for name in sorted(roads):
     exact[norm(name)].append(name)
     bare[base(norm(name))].append(name)
 def match(s):
-    n=norm(s); xs=exact[n]
+    n=norm(s)
+    # The 1924 street guide, printed p. 110, confirms McIver (capital I,
+    # often misread as lower-case l), and p. 107 confirms Barrett formerly Plant Ave.
+    if n in ('mclver','mclver st') and 'McIver St' in roads:return 'McIver St','source-reviewed OCR correction (1924 guide p. 110)'
+    if n in ('barrett formerly plant av','barrett formerly plant ave','plant av','plant ave') and 'Barrett St' in roads:return 'Barrett St','1924 guide historical alias (p. 107); confirm chronology'
+    xs=exact[n]
     if len(xs)==1:return xs[0],'normalized full name'
     if not xs and base(n)==n and len(bare[n])==1:return bare[n][0],'unique base name in study window'
     return None,None

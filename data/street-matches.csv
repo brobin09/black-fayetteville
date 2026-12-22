@@ -123,6 +123,8 @@ May,May St,unique base name in study window,1,candidate corridor
 Mcdaniel,McDaniel St,unique base name in study window,30,candidate corridor
 Mcduffie,McDuffie St,unique base name in study window,72,candidate corridor
 Mciver,McIver St,unique base name in study window,16,candidate corridor
+Mclver,McIver St,source-reviewed OCR correction (1924 guide p. 110),641,candidate corridor
+Mclver ',McIver St,source-reviewed OCR correction (1924 guide p. 110),1,candidate corridor
 Mcmillan,McMillan St,unique base name in study window,79,candidate corridor
 Mechanic,Mechanic St,unique base name in study window,330,candidate corridor
 Meeting,Meeting St,unique base name in study window,58,candidate corridor
@@ -551,8 +553,6 @@ Mckiver,,,1,unresolved
 Mckoy,,,1,unresolved
 Mclean,,,17,unresolved
 Mclvar,,,1,unresolved
-Mclver,,,641,unresolved
-Mclver ',,,1,unresolved
 Mcmil- Lan,,,1,unresolved
 Mcmillian,,,31,unresolved
 Mcmillon,,,1,unresolved

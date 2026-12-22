@@ -1,0 +1,13 @@
+const fs=require('fs'),path=require('path'),assert=require('assert'),{JSDOM}=require('jsdom');
+const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
+function mockLeaflet(w){
+ const layer=()=>({addTo(){return this},bindPopup(){return this},bindTooltip(){return this},getBounds(){return {isValid:()=>true}},on(){return this},setView(){return this},fitBounds(){return this},clearLayers(){return this},eachLayer(){return this},getLatLng(){return {lat:0,lng:0}},openPopup(){},invalidateSize(){return this},remove(){return this}});
+ w.L={map:layer,polyline:layer,tileLayer:layer,circleMarker:layer,layerGroup:layer,control:{scale:layer,layers:layer}};
+}
+function page(file,qs='',handler){const dom=new JSDOM(read(file),{url:'https://example.test/'+file+qs,runScripts:'outside-only'});let w=dom.window;mockLeaflet(w);w.HTMLElement.prototype.scrollIntoView=function(){};for(let f of ['data/bundle.js','data/spatial.js','data/heritage.js','data/institution-histories.js','data/historical-catalog.js'])w.eval(read(f));w.eval(read(file==='index.html'?'exhibition.js':'research.js'));handler(w.document,w);dom.window.close();console.log('PASS',file,qs)}
+page('index.html','',(d,w)=>{assert(d.querySelector('#homeAreas').children.length===7);d.querySelector('[data-query="Seabrook"]').click();assert(d.querySelector('#searchHits').textContent.includes('Seabrook'));d.querySelector('[data-year="1951"]').click();assert(d.querySelector('#edition').textContent.includes('1951'))});
+page('neighborhoods.html','#orange',(d,w)=>{assert(d.querySelector('#orange').textContent.includes('School, church'));assert.equal(w.BF_HERITAGE.areas.length,8)});
+page('then-now.html','',(d,w)=>{assert(d.querySelector('#smith-house'));assert(d.querySelector('#i86'));assert(d.querySelector('#roads').textContent.includes('McIver'));assert.equal(d.querySelectorAll('.ex-register').length,17)});
+page('street-walks.html','?street=Blount',(d,w)=>{assert(d.querySelector('#walkDetail').textContent.includes('Blount'));assert(d.querySelectorAll('[data-addr]').length>30);d.querySelector('#walkNext').click();assert(d.querySelector('#walkDetail').textContent.includes('Blount'))});
+page('institutions.html','#orange-school',(d,w)=>{assert(d.querySelector('#instFile').textContent.includes('Orange Street School'));assert(w.BF_INSTITUTIONS.length>=30);for(let x of w.BF_INSTITUTIONS)for(let i of x[5])assert(w.BF_DATA.records[i],x[1]+' invalid source reference');console.log('Institution index:',d.querySelector('#instCount').textContent)});
+page('updates.html','',(d,w)=>assert(d.querySelector('#checks').textContent.includes('Source checks')));
