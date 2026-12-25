@@ -1,7 +1,7 @@
 'use strict';
 (() => {
 const S=window.BF_SPATIAL, el=id=>document.getElementById(id), num=v=>v.toLocaleString('en-US'), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), q=new URLSearchParams(location.search), enc=encodeURIComponent;
-const nav=[['index','Exhibition'],['map','Directory map'],['street-walks','Street walks'],['neighborhoods','Neighborhoods'],['institutions','Institutions'],['threads','Stories'],['then-now','Then & now'],['terrain','3D terrain'],['press','The Voice'],['notebook','Notebook'],['updates','Project history'],['archive','Search']];
+const nav=[['index','Exhibition'],['map','Directory map'],['today','Today'],['street-walks','Street walks'],['neighborhoods','Neighborhoods'],['institutions','Institutions'],['threads','Stories'],['then-now','Then & now'],['terrain','3D terrain'],['press','The Voice'],['notebook','Notebook'],['updates','Project history'],['archive','Search']];
 el('geoHeader').innerHTML='<div class="top"><div class="wrap"><a class="wordmark" href="index.html">Black Fayetteville<span>HISTORICAL RECORDS PROJECT</span></a><nav class="nav" aria-label="Primary">'+nav.map(([p,n])=>'<a href="'+p+'.html" class="'+(location.pathname.endsWith('/'+p+'.html')?'active':'')+'">'+n+'</a>').join('')+'</nav></div></div>';
 el('geoFooter').innerHTML='<div class="footer"><div class="wrap"><div><span class="wordmark">Black Fayetteville</span><p>Source-centered public history · Working research edition</p></div><div><a href="sources.html">Methodology, limitations & downloads</a></div></div></div>';
 if(document.body.dataset.spatial!=='map')return;

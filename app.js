@@ -1,7 +1,7 @@
 'use strict';
 const D=window.BF_DATA, R=D.records, E=D.editions, I=D.issues, P=D.press, L=D.later;
 const $=s=>document.querySelector(s), F=n=>n.toLocaleString('en-US'), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), url=s=>encodeURIComponent(s), q=new URLSearchParams(location.search), page=document.body.dataset.page;
-const years=E.map(e=>e.year), marked=years.slice(0,8), topics=[...new Set(P.flatMap(p=>p[2]))], names=['Exhibition','Directory map','Street walks','Neighborhoods','Institutions','Stories','Then & now','3D terrain','The Voice','Notebook','Project history','Search'], paths=['index','map','street-walks','neighborhoods','institutions','threads','then-now','terrain','press','notebook','updates','archive'];
+const years=E.map(e=>e.year), marked=years.slice(0,8), topics=[...new Set(P.flatMap(p=>p[2]))], names=['Exhibition','Directory map','Today','Street walks','Neighborhoods','Institutions','Stories','Then & now','3D terrain','The Voice','Notebook','Project history','Search'], paths=['index','map','today','street-walks','neighborhoods','institutions','threads','then-now','terrain','press','notebook','updates','archive'];
 const directoryAssets=new Set(['1924-128','1924-230','1924-257','1937-41','1937-45','1937-94','1937-189','1937-235','1937-294','1937-310','1939-43','1939-91','1939-97','1939-102','1939-103','1939-187','1939-233','1943-208','1943-335','1948-49-363','1951-32','1951-35']);
 const pressAssets=new Set(['1946-02-01_ed-1-1','1948-04-29_ed-1-4','1953-12-01_ed-1-1','1954-03-01_ed-1-1','1955-01-01_ed-1-1','1960-11-01_ed-1-1','1969-09-25_ed-1-3','1974-05-01_ed-1-2']);
 const counts=Object.fromEntries(years.map(y=>[y,R.filter(r=>r[0]===y).length]));
