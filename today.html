@@ -15,6 +15,7 @@ h1{font-size:34px;margin:26px 0 6px;color:#002d72}h2{font-size:23px;margin:34px 
 .key{font:13px Arial,sans-serif;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:8px 0}.key i{display:inline-block;width:18px;height:11px;margin-right:4px;border:1px solid #999}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font:14px/1.4 Arial,sans-serif;background:#fff}th,td{border-bottom:1px solid #ddd5c6;padding:7px 9px;text-align:left;vertical-align:top}td.n,th.n{text-align:right;white-space:nowrap}
 button.link{border:0;background:none;padding:0;font:inherit;color:#002d72;text-decoration:underline;cursor:pointer;text-align:left}
+.summary{background:#fff;border:1px solid #ddd5c6;border-top:4px solid #002d72;border-radius:6px;padding:4px 20px;margin:18px 0}.summary h2{margin:14px 0 6px}.summary li{margin:6px 0}.summary p{font-size:14px;color:#555}
 footer{font-size:15px;margin:30px 0 40px}
 </style></head><body>
 <header><div class="wrap"><a class="brand" href="index.html">Black Fayetteville</a><a href="index.html">Home</a><a href="map.html">Historical map</a><a href="today.html" aria-current="page">Today</a></div></header>
@@ -22,6 +23,7 @@ footer{font-size:15px;margin:30px 0 40px}
 <h1>Black Fayetteville today</h1>
 <p>Where Black residents live now, from the U.S. Census Bureau’s American Community Survey, 2020–2024.</p>
 <p class="draft"><b>Draft.</b> Made with AI (Claude) and not checked. These are survey estimates with margins of error.</p>
+<section class="summary" aria-labelledby="sumh"><h2 id="sumh">What this page shows</h2><ul><li>Black residents make up 42% of Fayetteville, and half of them live in the 17 of 51 census tracts that are majority Black.</li><li>Black households are less likely to own their home: 40%, against 51% of other households.</li><li>The 1930s areas still differ today. Ground labeled “Poor Residential” is 56% Black, against 16% for ground labeled “Best Residential.”</li></ul><p>Black homeownership counts households with a Black householder; “other households” are all the rest. Comparisons with the 1930s are rough averages by land area and do not show cause.</p></section>
 <div class="stats" id="stats"></div>
 <h2>Map by census tract</h2>
 <div class="key" id="key"></div>
@@ -56,7 +58,7 @@ const over={'1930s HOLC outlines':holc};if(D.hist.length)over['Historic neighbor
 L.control.layers(null,over,{collapsed:false}).addTo(map);
 function table(t,head,rows){const h=add(add(t,'thead'),'tr');for(const [x,n] of head)add(h,'th',x,n?'n':'');const b=add(t,'tbody');for(const r of rows){const tr=add(b,'tr');r.forEach((c,i)=>{const td=add(tr,'td',null,head[i][1]?'n':'');td.append(c)})}}
 if(D.hist.length){const s=$('hist');add(s,'h2','Historic neighborhoods today');add(s,'p','Each neighborhood from the historical pages, matched to the one census tract at its marker. The tract may cover more or less than the old neighborhood.');
- const t=add(add(s,'div',null,'scroll'),'table');table(t,[['Historic neighborhood'],['Tract today'],['Black residents',1],['Black homeownership',1]],D.hist.map(h=>{const a=el('button',h[0],'link');a.onclick=()=>{map.setView([h[5],h[6]],15);dot[h[0]].openTooltip();$('map').scrollIntoView({behavior:'smooth'})};return [a,h[1],pc(h[2]),h[3]===null?'–':`${pc(h[3])} of ${num(h[4])}`]}))}
+ const t=add(add(s,'div',null,'scroll'),'table');table(t,[['Historic neighborhood'],['Tract today'],['Black residents',1],['Black homeownership',1]],D.hist.map(h=>{const a=el('button',h[0],'link');a.onclick=()=>{map.setView([h[5],h[6]],15);dot[h[0]].openTooltip();$('map').scrollIntoView({behavior:'smooth'})};return [a,h[1],h[2]===null?'Too few residents':pc(h[2]),h[3]===null?'–':`${pc(h[3])} of ${num(h[4])}`]}))}
 if(D.holcrows.length){const s=$('holc');add(s,'h2',D.fay?'The 1930s HOLC areas today':'The old redlining grades today');add(s,'p','The average Black share of today’s census tracts across the ground each 1930s area covered. It is weighted by land area, not by where people live, so treat it as a rough guide. It does not show that the grades caused today’s pattern.');
  const t=add(add(s,'div',null,'scroll'),'table');table(t,[['1930s area'],['Black share today',1],['Ground covered by city tracts',1]],D.holcrows.map(r=>[r[0],r[1]+'%',r[2]+'%']))}
 $('majh').textContent='Majority-Black census tracts today';
